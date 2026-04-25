@@ -1,0 +1,154 @@
+@charset "UTF-8";
+/* CSS Document */
+
+body{
+background-color: #1F2720;
+}
+
+.row{
+padding-bottom: 20px;
+} /*body copy & site alignment */
+
+.navbar-expand-lg{
+background-color: antiquewhite;
+font-family: Constantia, "Lucida Bright", "DejaVu Serif", Georgia, "serif";
+margin-bottom: 15px;
+}
+
+.navbar-brand{
+font-size: 25px;
+color:#1f2720;
+font-family:Baskerville, "Palatino Linotype", Palatino, "Century Schoolbook L", "Times New Roman", "serif";
+} /*wordmark*/
+
+.nav-item{
+font-size:18px;
+font-family: Cambria, "Hoefler Text", "Liberation Serif", Times, "Times New Roman", "serif";
+}
+
+.dropdown-menu{
+background-color: antiquewhite;
+color:#1F2720;
+font-size: 18px;
+font-family: Cambria, "Hoefler Text", "Liberation Serif", Times, "Times New Roman", "serif";
+}/*nested nav*/
+
+.col p{
+margin: 20px;
+font-weight: lighter;
+font-size: 20px;
+font-family: "Gill Sans", "Gill Sans MT", "Myriad Pro", "DejaVu Sans Condensed", Helvetica, Arial, "sans-serif";
+color:antiquewhite;
+}
+
+.card-img-top{
+object-fit: cover;
+aspect-ratio: 4/3;
+}/*lrg card*/
+
+.card-body{
+  justify-content: center;
+}/*all cards*/
+
+.object-fit-cover{
+object-fit: cover;
+}/*all cards*/
+
+.col-md-5 p{
+font-weight: lighter;
+font-size: 20px;
+font-family: "Gill Sans", "Gill Sans MT", "Myriad Pro", "DejaVu Sans Condensed", Helvetica, Arial, "sans-serif";
+color:antiquewhite;
+margin: 7px 10px 0px;
+}
+
+.btn{
+width: 75%;
+background-color: #daa520;
+border-radius: 15px;
+color: #1F2720;
+}/*all btns*/
+
+.btn:hover{
+background-color:#B68A1C;
+}/*all btns*/
+
+H3{
+COLOR: #DAA520;
+text-align: center;
+font-family: Constantia, "Lucida Bright", "DejaVu Serif", Georgia, "serif";
+} /*body & card headings */
+
+a{
+text-decoration: none;
+}/*all links*/
+
+.card{
+margin: auto 10% 10%;
+background-color: antiquewhite;
+}
+
+.card h-100{
+margin: 0px;
+}
+
+.card a{
+color:#1F2720;
+}/*links on cards*/
+
+.container-fluid.footer{
+background-color:antiquewhite;
+padding-top: 15px;
+color:#1F2720;
+text-align: left;
+margin:10px;
+}
+
+h4{
+font-size: 15px;
+font-weight: 600;
+font-kerning: auto;
+text-decoration: underline;
+font-family: Baskerville, "Palatino Linotype", Palatino, "Century Schoolbook L", "Times New Roman", "serif";
+text-align: left;
+color:#1F2720;
+}/*footer*/
+
+.checkbox{
+color:antiquewhite;
+}
+
+.form-select{
+width:100%;
+}
+
+.form-label{
+color:antiquewhite;
+}
+
+.form-check{
+color:antiquewhite;
+}
+
+form{
+margin: 0px 50px 0px 0px;
+}
+
+.contact-image{
+margin: 30px 2% 0px 0px;
+}/*contact us*/
+
+h5{
+font-size: 12px;
+text-align: right;
+margin-top: 85px;
+}/*copyright*/
+
+.column-gap-2 a{
+color:black;
+font-size: 12px;
+}
+
+.ratio{
+margin: 15px;
+}/*video*/
